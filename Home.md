@@ -30,10 +30,25 @@ This is a quick breakdown of the need-to-know paths of Laravel as it relates to 
 * /resources/assets/views - HTML View files used to display data on the site
 
 ### Routes ###
+In order for Laravel to know what actions to perform or what pages to show, a _route_ needs to be specified. Routes can be used to specify 'pretty path' names in the URL where certain actions can be performed or pages shown.
+
+#### Modifying Routes ####
+Routes can be configured in the file `/app/Http/routes.php`. Routes are separated into groups. Groups are assigned a prefix - in the browser, this is the first part of the url. For example, the "Admin" group has the prefix "admin", so when you hit "http://192.168.33.10/**admin**" it takes you to the dashboard.
+
+Inside of each group there are additional routes. These can be specified as "get", "post", "patch", "push", "delete" or "resource". The first parameter is the URL (with respect to the prefix), and the second parameter is the controller[@method] that should be invoked. In the case of the URL, it will always be the prefix + URL. So, if the group prefix is "admin" and the url is "test", you would invoke this route by hitting "/admin/test".
 
 ### Controllers ###
+Controllers can be added in `/app/Base/Controllers` or `/app/Http/Controllers`.
+
+### Models ###
+Models can be added in `/app`.
 
 ### Views ###
+Views can be added in `/resources/views`
+
+#### Blade Templating Engine ####
+
+
 
 ## Creating a new Section ##
 
