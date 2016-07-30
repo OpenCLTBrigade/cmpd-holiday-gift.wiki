@@ -29,6 +29,10 @@ Before delving too deep into the framework check out the "[***Adding & Updating*
 ## Adding & Updating PHP Libraries ##
 
 ### Composer ###
+[Composer](https://getcomposer.org/doc/00-intro.md) is a package manager for PHP, similar to pip, npm and bower. You can use it to install external PHP libraries and have them automatically include into the project. All libraries that have already been download can be viewed in the _composer.json_ file.
+
+#### Installing new libraries ####
+To install a new library, find the package you wish to install on [Packgist](https://packagist.org/) and execute `composer require [package-name]`. This will download and install the package to the folder _/vendor_. As long as the library supports it, you can now access it by its namespace throughout the project.
 
 ## Adding & Updating JS/CSS ##
 
