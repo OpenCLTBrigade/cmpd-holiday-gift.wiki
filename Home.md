@@ -72,3 +72,5 @@ Most files that are going to be modified will be in the resources/assets folders
 
 * /resources/assets/js - admin.js & application.js
 * /resources/assets/less - admin.less, application.less & skin-cmpd.less
+
+Remember: Making any changes to the above files requires running `gulp` in the root directory to compile them.
