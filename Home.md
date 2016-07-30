@@ -43,4 +43,7 @@ For development purposes, for now, JavaScript should be developed inline or in a
 #### Installing new Libraries ####
 To install a new library, find the package you wish to install on [Bower Search](https://bower.io/search/) and execute `bower install --save [package-name]`. This will download and install the package to the folder _/resources/assets/vendor_. By default it should install to _/bower\_components/_, but there is a hidden file `.bowerrc` that changes the default save path.
 
+#### Compiling into assets ####
+Now that your library is installed, edit `gulpfile.js` and add your file to the appropriate build section. Once you execute `gulp`, your library will be automatically included in the generated output.
+
 ### Common JavaScript & CSS files to modify ###
