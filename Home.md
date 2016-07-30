@@ -55,7 +55,7 @@ Creating a new section requires creating a new controller and setting up the app
 
 ### Creating a controller ###
 * Create a new PHP file under `/app/Http/Controllers/[route prefix]`
-** All controllers are named CamelCase with the format: [section]Controller.php
+  * All controllers are named CamelCase with the format: [section]Controller.php
 * Have that controller extend the appropriate [route prefix]Controller
 * Implement the base methods "index", "store", "show", "edit", "update" and "destroy"
 * Compare to existing controllers for anything missing
