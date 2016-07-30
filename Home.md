@@ -8,9 +8,26 @@ Before delving too deep into the framework check out the "[***Adding & Updating*
 
 ## Understanding the Framework ##
 
-## Laravel ##
+## Laravel 5 ##
+
+Laravel is a common PHP MVVC Framework. It's designed to enforce a set of rules that should make projects quicker to develop for and more predictable. To an outsider it can look complicated and messy, but once you know where to look it becomes simpler to work with. This section will breakdown how to work with Laravel as well as how to extend the CMPD project with new code.
 
 ### File Structure ###
+This is a quick breakdown of the need-to-know paths of Laravel as it relates to the CMPD project. There are plenty more directories available than are listed here, but they are generally only for Laravel's use and are not normally accessed.
+
+* /app - Models are stored in the root of this directory
+* /app/Base/Controllers - Custom base controllers for all pages. Other controllers can inherit from these
+* /app/Base/Forms - Custom base forms for all pages. Other forms can inherit from these
+* /app/Base/Helpers - Customer functions that take an input and generate output
+* /app/Base/Services - Custom functions that can be used to perform some action
+* /app/Forms/* - Forms for the "Create" pages
+* /app/Http/Controllers - Controllers used for managing how pages load and deal with models
+* /app/Http/Middleware - Classes used to control/format data between the REQUEST, Controller and Views (not actively used right now)
+* /app/Http/Requests - Classes used to customize, restrict and modify REQUEST objects
+* /public - Publically accessible files. Anything put in this folder can be accessed through the web
+* /resources/assets/js - JavaScript files commonly used for the application
+* /resources/assets/less (and sass) - Stylesheet files commonly used for the application
+* /resources/assets/views - HTML View files used to display data on the site
 
 ### Routes ###
 
