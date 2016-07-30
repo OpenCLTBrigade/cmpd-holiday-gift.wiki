@@ -68,3 +68,7 @@ To install a new library, find the package you wish to install on [Bower Search]
 Now that your library is installed, edit `gulpfile.js` and add your file to the appropriate build section. Once you execute `gulp`, your library will be automatically included in the generated output.
 
 ### Common JavaScript & CSS files to modify ###
+Most files that are going to be modified will be in the resources/assets folders. Typically you'll modify the files:
+
+* /resources/assets/js - admin.js & application.js
+* /resources/assets/less - admin.less, application.less & skin-cmpd.less
