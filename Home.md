@@ -57,6 +57,17 @@ Views can be added in `/resources/views`
 ## Creating a view ##
 
 ## Creating and updating a form ##
+There are two methods being used to build forms right now. Blade & Vue or the Kris library. Each has its own pros and cons that should be reviewed before developing a form.
+
+### Using Blade & Vue ###
+Using the Blade engine and Vue you can make much more dynamic custom forms. These require more work than a Kris setup but can be used to do more unique or complicated data collecting.
+
+... example section ...
+
+### Using Kris ###
+[Kris](https://github.com/kristijanhusak/laravel-form-builder) is the name of the default form builder that comes standard with Laravel. It can be used to build standard forms in a very simple manner using PHP. It makes developing simple forms extremely easy, but it lacks the ability to do custom forms. If all you're doing is collecting basic information, using a Kris form may be the way to go.
+
+... example section ...
 
 ## Adding & Updating PHP Libraries ##
 
