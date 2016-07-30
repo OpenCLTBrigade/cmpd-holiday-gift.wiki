@@ -4,7 +4,7 @@ Welcome to the CMPD wiki!
 
 CMPD uses a mixture of various libraries and APIs. This document will discuss how these libraries and APIs mesh and how to use them to add-on to the existing system.
 
-Before delving too deep into the framework check out the "[***Adding & Updating***](#Adding & Editing PHP Libraries)" sections at the bottom to get a better feel for how to manage with the individual components of the system.
+Before delving too deep into the framework check out the "[***Adding & Updating***](#adding--updating-php-libraries)" sections at the bottom to get a better feel for how to manage with the individual components of the system.
 
 ## Understanding the Framework ##
 
