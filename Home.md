@@ -1,0 +1,37 @@
+Welcome to the CMPD wiki!
+
+# Developing for CMPD #
+
+CMPD uses a mixture of various libraries and APIs. This document will discuss how these libraries and APIs mess and how to use them to add-on to the existing system.
+
+## Updating JavaScript & CSS ##
+
+### Gulp ###
+[Gulp](https://github.com/gulpjs/gulp#what-is-gulp), as far as this project is concerned, is used to combine JavaScript and CSS into single files to be included as needed throughout the site. Every JS file and stylesheet that needs to be combine should be listed in _gulpfile.js_ in the project root directory. If you need to update a stylesheet or JS file, navigate to the root directory of the project and execute `gulp` in the command line.
+
+For development purposes, for now, JavaScript should be developed inline or in a separate file that is loaded in on the page during development. Once development on that page is done the code should be merged into the main stylesheet or linked to in _gulpfile_.js and `gulp` should be execute.
+
+### Bower ###
+[Bower](https://bower.io/) is essentially _composer_, _npm_ or even _pip_ for the web. It's sole purpose is to make various JavaScript and style libraries easy to download and keep up-to-date.
+
+### Common JavaScript & CSS files to modify ###
+
+## Understanding the Framework ##
+
+## Laravel ##
+
+### File Structure ###
+
+### Routes ###
+
+### Controllers ###
+
+### Views ###
+
+## Creating a new Section ##
+
+## Creating a list ##
+
+## Creating a view ##
+
+## Creating and updating a form ##
