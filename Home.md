@@ -51,6 +51,26 @@ Views can be added in `/resources/views`
 
 
 ## Creating a new Section ##
+Creating a new section requires creating a new controller and setting up the appropriate menu item for it to be accessible.
+
+### Creating a controller ###
+* Create a new PHP file under `/app/Http/Controllers/[route prefix]`
+** All controllers are named CamelCase with the format: [section]Controller.php
+* Have that controller extend the appropriate [route prefix]Controller
+* Implement the base methods "index", "store", "show", "edit", "update" and "destroy"
+* Compare to existing controllers for anything missing
+* Setup access to controller in [routes](#routes)
+
+### Updating the menu ###
+Modify `/app/Http/Middleware/Custom/MakeMenu.php` to add a new menu item
+
+### Structure of a section ###
+Typically, each section will be broken down into the following kind of setup:
+
+1. List all [section] - This will list all items associated with this section
+  1. This commonly refer uses the "index" method on the associated controller
+  2. This table will normally have "Show", "Edit" and "Delete" buttons, which are associated with the method of the same name on the controller
+2. Add new [section] - This will provide the "Create"/"Edit" form page to add a new instance of this [section]
 
 ## Creating a list ##
 
