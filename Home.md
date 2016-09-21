@@ -84,8 +84,8 @@ Using the Blade engine and Vue you can make much more dynamic custom forms. Thes
 
 ... example section ...
 
-### Using Kris ###
-[Kris](https://github.com/kristijanhusak/laravel-form-builder) is the name of the default form builder that comes standard with Laravel. It can be used to build standard forms in a very simple manner using PHP. It makes developing simple forms extremely easy, but it lacks the ability to do custom forms. If all you're doing is collecting basic information, using a Kris form may be the way to go.
+### Using Laravel Form Builder ###
+[Laravel Form Builder](https://github.com/kristijanhusak/laravel-form-builder) is the name of the default form builder that comes standard with Laravel. It can be used to build standard forms in a very simple manner using PHP. It makes developing simple forms extremely easy, but it lacks the ability to do custom forms. If all you're doing is collecting basic information, using a Kris form may be the way to go.
 
 ... example section ...
 
